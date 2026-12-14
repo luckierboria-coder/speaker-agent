@@ -6,3 +6,14 @@
 - 遵循声学目标优先原则；区分数据契约测试、物理求解、基准验证与真实工程验证。
 - 保留各自许可证及数据授权边界；README 的许可说明与根 LICENSE 存在不一致，未核对前不得改变许可或默认重新授权。
 - 每阶段提交并更新既有进度文档，注明证据、限制和下一步。
+
+---
+
+# SpeakerAgent — Agent navigation
+
+Before discovering, developing or creating projects, read the [canonical project management standard](https://github.com/luckierboria-coder/General-Projects/blob/main/PROJECT-MANAGEMENT.md). This is an independent general engineering project; preserve its build, package structure and existing technical direction. Do not duplicate or arbitrarily migrate the project.
+
+- Read README.md, the roadmap and engineering specifications in docs/, and actual src/ and tests/; check current branch and CI.
+- Follow the acoustic-target-first principle. Distinguish data contract tests, physical solving, benchmark validation and real engineering validation.
+- Preserve applicable licenses and data authorization boundaries. README licensing text conflicts with root LICENSE; do not change licenses or assume relicensing before reconciliation.
+- Commit at each stage and update the existing progress document with evidence, limitations and next steps.
