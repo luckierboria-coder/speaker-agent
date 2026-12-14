@@ -1,0 +1,8 @@
+# SpeakerAgent — Agent 导航
+
+开始检索、开发或创建项目之前，先读取 [统一项目管理规范](https://github.com/luckierboria-coder/General-Projects/blob/main/PROJECT-MANAGEMENT.md)。本仓库是独立通用工程；保持其构建、包结构和现有技术路线，不重复创建项目或擅自迁移。
+
+- 先读取 README.md、docs/ 中的路线和工程规格、实际 src/ 与 tests/，核对当前分支及 CI。
+- 遵循声学目标优先原则；区分数据契约测试、物理求解、基准验证与真实工程验证。
+- 保留各自许可证及数据授权边界；README 的许可说明与根 LICENSE 存在不一致，未核对前不得改变许可或默认重新授权。
+- 每阶段提交并更新既有进度文档，注明证据、限制和下一步。
