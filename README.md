@@ -1,5 +1,7 @@
 # SpeakerAgent
 
+> Project category: general engineering software. This remains an independent repository with its own CI, package structure, and licensing status; see the [general project catalog](https://github.com/luckierboria-coder/General-Projects).
+
 **Agent-ready engineering tools for acoustic-target-driven loudspeaker driver design.**
 
 SpeakerAgent is a deterministic, AI-provider-neutral engineering tool layer. It connects acoustics, electromechanical modeling, structural geometry and motor fitting through existing CAD/CAE/measurement software used by acoustic engineers. It does **not** bundle a language model, implement a new FEM solver, or demand a migration from an established COMSOL/ANSYS/MATLAB/KLIPPEL workflow. External Codex/Claude or other agents may use its validated tools.
