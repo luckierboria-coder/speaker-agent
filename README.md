@@ -1,5 +1,7 @@
 # SpeakerAgent
 
+**Agent 统一管理入口：** [统一项目管理规范](https://github.com/luckierboria-coder/General-Projects/blob/main/PROJECT-MANAGEMENT.md) · [本仓库 AGENTS.md](AGENTS.md)。
+
 > Project category: general engineering software. This remains an independent repository with its own CI, package structure, and licensing status; see the [general project catalog](https://github.com/luckierboria-coder/General-Projects).
 
 **Agent-ready engineering tools for acoustic-target-driven loudspeaker driver design.**
