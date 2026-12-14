@@ -1,3 +1,19 @@
+# 声学优先参考基准
+
+尚未提交任何实测、仿真或解析数值输出作为已验证基准。
+
+候选参考：
+1. 解析小信号集总电路的单位及守恒检查。
+2. 声明适用范围的障板刚性活塞辐射。
+3. COMSOL Lumped Loudspeaker Driver（Model ID 12295），核实许可及源文件后使用。
+4. 具有独立记录频响及电阻抗的真实单元。
+
+每个接受的测试样例保存来源 URL/文件哈希、单位、参考条件、输入快照、求解器版本、数值输出、验收标准及实测/计算来源。
+
+单元测试合成数值均标记 "synthetic-test-only"，不是物理参考结果。
+
+---
+
 # Acoustic-first reference benchmarks
 
 No measured, simulated or analytic numerical output is committed as a verified benchmark yet.
